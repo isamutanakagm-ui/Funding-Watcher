@@ -1,12 +1,52 @@
-件名: [公募Watch] 2026-11-30 新規 1 / 更新 0
+件名: [公募Watch] 2026-12-01 新規 10 / 更新 2
 ============================================================
 
 ▼ 新規公募 (タグ一致優先)
 ------------------------------------------------------------
-△ [JST] データベースユーザ支援（ヘルプデスク）／支援センター(JREC-IN Portal、researchmap) / 専門員
-    タグ: - | 締切: 随時 | 勤務地: 東京都千代田区
-    https://www.jst.go.jp/saiyou/pdf/bosyu261118_jrecin.pdf
+◎ [JREC-IN URA / 山口大学] 契約専門職員の公募（EPOCH担当リサーチ・エコシステム・プロデューサー（REP））
+    タグ: PO/PM系 | 締切: 2026年11月27 | 勤務地: 
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111931
+
+◎ [JREC-IN URA / 国立大学法人熊本大学] 国立大学法人熊本大学　URA（職名：研究コーディネーター）【IR専任】の公募
+    タグ: URA/研究推進 | 締切: 2026年11月27 | 勤務地: 
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111920
+
+◎ [JREC-IN URA / 法政大学] 専門嘱託（研究開発センターURA（リサーチ・アドミニストレーター））の公募
+    タグ: URA/研究推進 | 締切: 2026年11月30 | 勤務地: 
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126112051
+
+△ [JAMSTEC(via JREC-IN)] 物質地球科学研究部門　環境物質研究プログラム　副主任研究員もしくは研究員（BKS26-003）
+    タグ: - | 締切: 2026年11月30 | 勤務地: 
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126112032
+
+△ [JREC-IN URA] 中東・イスラムユニット 管理職候補（900～1,200万円・虎ノ門駅徒歩1分）
+    タグ: - | 締切: 2026年12月01 | 勤務地: 
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126120007
+
+△ [JREC-IN URA / 国立研究開発法人医薬基盤・健康・栄養研究所] 研究調整専門員(希少疾病医薬品等開発振興業務等)の公募
+    タグ: - | 締切: 2026年11月30 | 勤務地: 
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111984
+
+× [理研] 計算科学研究センター プロセッサ研究チーム - 研究員・特別研究員・リサーチ・アソシエイト募集（26-1978） (PI: チームプリンシパル：佐野 健太郎)
+    タグ: - | 締切: 候補者が決まり次第 | 勤務地: 兵庫県神戸市
+    https://www.riken.jp/careers/researchers/20261201_4/index.html
+
+× [理研] 環境資源科学研究センター 質量分析・顕微鏡解析ユニット - パートタイマー募集（26-2084） (PI: ユニットリーダー: 平井 優美)
+    タグ: - | 締切: 候補者が決まり次第 | 勤務地: 茨城県つくば市
+    https://www.riken.jp/careers/researchers/20261201_3/index.html
+
+× [理研] 環境資源科学研究センター 植物脂質研究チーム - 事務パートタイマーⅠまたはⅡ募集（研究補助）（26-2088） (PI: チームディレクター:中村 友輝)
+    タグ: - | 締切: 候補者が決まり次第 | 勤務地: 神奈川県横浜市
+    https://www.riken.jp/careers/researchers/20261201_2/index.html
+
+× [理研] 環境資源科学研究センター 植物脂質研究チーム - 研究パートタイマーIまたはⅡ募集（研究補助）（26-2027） (PI: チームディレクター:中村 友輝)
+    タグ: - | 締切: 候補者が決まり次第 | 勤務地: 神奈川県横浜市
+    https://www.riken.jp/careers/researchers/20261201_1/index.html
 
 
 ▼ 更新公募
 ------------------------------------------------------------
+・[JAMSTEC(via JREC-IN)] 千葉大学環境リモートセンシング研究センター特任研究員（AIを活用した季節内・季節予測モデルの研究開発）の公募について
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126110287
+・[JREC-IN URA / 【長崎大学] 【長崎大学】研究開発推進機構リサーチ・アドミニストレーターの公募（知的財産室URA）
+    https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111945
